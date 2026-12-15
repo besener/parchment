@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spring Graduate Seminar - Parchment</title>
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Font Awesome CDN for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H9Z2ZPPD9H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-H9Z2ZPPD9H');
+</script>
+</head>
+<body data-page="{{PAGE}}">
+  
+  <!-- ===========================
+       Header Section
+       =========================== -->
+  <header>
+    <h1>Parchment</h1>
+    <p>My blog about life in/outside academia</p>
+    <nav>
+      <a href="https://besener.github.io/parchment/"><strong>Home</strong></a>
+    </nav>  
+    <nav> 
+      <!-- Back link dynamically updated via JS -->
+      <a id="back-link" class="back-link" href="../index.html">← Back to Page</a>
+    </nav>
+  </header>
+
+  <!-- ===========================
+       Main Post Content
+       =========================== -->
+  <main>
+    <!-- Featured image for the post -->
+    <div class="post-featured-post">
+      <img src="images/spg26gseminar.jpg" alt="Spring Graduate Seminar">
+    </div>
+
+    <!-- Article content -->
+    <article>
+       <h2>Spring Graduate Seminar</h2>
+  <p id="post-date"><em>June 9, 2026</em></p>
+  
+  <h4></h4>
+  <p></p>
+
+  <h4></h4>
+  <p>Wrapping up our quarter-long spring graduate seminar (ART_HIST 420 / MENA 411) with my students’ final research paper presentations over the last two weeks was a wonderful three-hour-block of classes. Ten weeks is never quite enough time in a graduate seminar to explore one research topic in depth. Still, I see this as a great chance for Ph.D. students to practice reading efficiently, taking notes, and writing well under time pressure. I asked them to write a 5,000-word final paper, but my main goal was to help them build strong writing habits. I asked them to practice free writing without stopping to type at the end of each meeting. I also encouraged them to spend 2-3 hours each week on their papers. For graduate students, finding three hours can be difficult with all their other duties—teaching, grading, attending seminars, reading, language study, leadership, and personal life. However, establishing a 2-3-hour timeslot per week is crucial for building a writing habit which would be rewarding for them in the long term. I believe that writing seminar papers helps students develop close reading skills, form a thesis and research questions, write arguments, and use strong sources. These papers also teach them how to read between the lines, prepare drafts, outlines, and mind maps, and understand the structure and elements of academic writing.</p>
+
+  <h4></h4>
+  <p>In my “Landscapes of Healing in the Premodern World” graduate seminar, my students read about medieval and early modern landscapes, built environments, gardens, hospitals, magic-medicinal objects, talismans, and amulets. Since most of my graduate students work on the modern and contemporary period, they found it interesting to read about a period they may not know well. I am sure they have learned a lot and stepped outside their own research fields to train as thinkers who can engage with a broader chronology and geography. I encouraged my students to think about the seminar’s theoretical readings on landscape, senses, healing, and therapy, and to apply these ideas to any time or place they wanted. Rather than restricting them to the premodern world, I asked them to work on papers that would support their exams, reading lists, dissertation chapters, or future publications. Their presentations covered topics from Yugoslav monuments to dragons and bronze door knockers in Cizre, healing shrines in pre-colonial Fanteland, the Hospices de Beaune in France, North American land art, and water therapy in South Africa. In our last class, we celebrated the end of the spring quarter with blueberry muffins and cranberry pie. Now, my students are preparing to travel for summer research, language study, and reading lists. Over the next several days, I look forward to reading their final papers with my coffee and offering feedback and suggestions, which is one of the most rewarding and joyful aspects of my teaching philosophy.</p>
+
+  <h4></h4>
+    <div class="post-featured-post">
+      <img src="images/spg26gradseminar.jpg" alt="Spring 2026 Graduate Seminar">
+    </div>
+  <p></p>
+
+  <h4></h4>
+  <p></p>
+  
+  <h4></h4>
+  <p></p>
+    </article>
+
+    <!-- Duplicate back link at the bottom for convenience -->
+    <p><a id="back-link-bottom" class="back-link" href="../index.html">← Back to Page</a></p>
+  </main>
+
+  <!-- ===========================
+       Footer Section
+       =========================== -->
+  <footer>
+    <p>
+      <a href="../about.html"><strong>About Me</strong></a> |
+      <span class="social-icons">
+        <a href="https://github.com/besener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/besener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://instagram.com/bihter.esener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://flickr.com/besener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-flickr"></i>
+        </a>
+      </span>
+    </p>
+    <p>© 2026 Parchment</p>
+  </footer>
+
+  <!-- ===========================
+       JavaScript Section
+       Timezone-safe date display
+       =========================== -->
+  <script>
+    const postDateEl = document.getElementById('post-date');
+    if(postDateEl){
+      const isoDateStr = postDateEl.textContent.trim(); // e.g., "2025-08-20"
+
+      // Only process if the date looks valid
+      if (/^\d{4}-\d{2}-\d{2}$/.test(isoDateStr)) {
+        // Add T00:00:00 to force UTC parsing (prevents timezone shifts)
+        const dateObj = new Date(isoDateStr + "T00:00:00");
+
+        // Format nicely for display
+        postDateEl.textContent = dateObj.toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric'
+        });
+      }
+    }
+  </script>
+</body>
+</html>
