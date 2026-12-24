@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweetest Winter Baking - Parchment</title>
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- Font Awesome CDN for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H9Z2ZPPD9H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-H9Z2ZPPD9H');
+</script>
+</head>
+<body data-page="{{PAGE}}">
+  
+  <!-- ===========================
+       Header Section
+       =========================== -->
+  <header>
+    <h1>Parchment</h1>
+    <p>My blog about life in/outside academia</p>
+    <nav>
+      <a href="https://besener.github.io/parchment/"><strong>Home</strong></a>
+    </nav>  
+    <nav> 
+      <!-- Back link dynamically updated via JS -->
+      <a id="back-link" class="back-link" href="../index.html">← Back to Page</a>
+    </nav>
+  </header>
+
+  <!-- ===========================
+       Main Post Content
+       =========================== -->
+  <main>
+    <!-- Featured image for the post -->
+    <div class="post-featured-post">
+      <img src="images/winterbaking-a.jpg" alt="Sweetest Winter Baking">
+    </div>
+
+    <!-- Article content -->
+    <article>
+       <h2>Sweetest Winter Baking</h2>
+  <p id="post-date"><em>December 23, 2026</em></p>
+  
+  <h4></h4>
+  <p>Baking during the holidays always feels special. Maybe it is the cozy warmth of the oven on a chilly day, or the sweet smell of butter, powdered sugar, and vanilla as you make icing. We made classic sugar cookie dough two days ago and let it chill in the fridge. With colorful icing and sprinkles, sugar cookies are fun to decorate, perfect to share with friends and family, or to enjoy quietly with a cup of coffee or tea.</p>  
+  
+  <h4></h4>
+  <p>Baking is a bit like chemistry. You measure ingredients, make the dough, and let it chill. Then you watch the cookies in the oven as they turn golden, which can be surprisingly relaxing. Finally, the fun part comes—rolling out the dough, cutting shapes, and decorating. What makes holiday baking so enjoyable is putting together a tray with our funny decorations.</p>
+
+  <h4></h4>
+  <p>As the year ends, I notice that these little moments make the holidays feel extra warm and cozy. A warm kitchen, fresh cookies, a cup of hot chocolate or coffee, and a chance to slow down and enjoy it all. I hope you get a chance to do some holiday baking. Some of the best holiday memories start with just flour, butter, sugar, and a warm oven. Happy holidays and happy baking!</p>
+      
+  <h4></h4>
+    <div class="post-featured-post">
+      <img src="images/winterbaking-b.jpg" alt="Sugar Cookie Decorations">
+    </div>
+  <p></p>
+
+  <h4></h4>
+  <p></p>
+
+  <h4></h4>
+    <div class="post-featured-post">
+      <img src="images/winterbaking-c.jpg" alt="Funny Sugar Cookie Decorations">
+    </div>
+  <p></p>
+      
+  <h4></h4>
+  <p></p>
+    </article>
+
+    <!-- Duplicate back link at the bottom for convenience -->
+    <p><a id="back-link-bottom" class="back-link" href="../index.html">← Back to Page</a></p>
+  </main>
+
+  <!-- ===========================
+       Footer Section
+       =========================== -->
+  <footer>
+    <p>
+      <a href="../about.html"><strong>About Me</strong></a> |
+      <span class="social-icons">
+        <a href="https://github.com/besener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/besener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://instagram.com/bihter.esener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://flickr.com/besener" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-flickr"></i>
+        </a>
+      </span>
+    </p>
+    <p>© 2026 Parchment</p>
+  </footer>
+
+  <!-- ===========================
+       JavaScript Section
+       Timezone-safe date display
+       =========================== -->
+  <script>
+    const postDateEl = document.getElementById('post-date');
+    if(postDateEl){
+      const isoDateStr = postDateEl.textContent.trim(); // e.g., "2025-08-20"
+
+      // Only process if the date looks valid
+      if (/^\d{4}-\d{2}-\d{2}$/.test(isoDateStr)) {
+        // Add T00:00:00 to force UTC parsing (prevents timezone shifts)
+        const dateObj = new Date(isoDateStr + "T00:00:00");
+
+        // Format nicely for display
+        postDateEl.textContent = dateObj.toLocaleDateString('en-US', {
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric'
+        });
+      }
+    }
+  </script>
+</body>
+</html>
